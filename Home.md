@@ -7,5 +7,5 @@ Why automation ?? Why home security needs to be automated ? Well, We're bloody b
 
 ### Table of contents
 1. [Introduction](https://github.com/dinanjana/CO321-Project-IoT_Project/wiki)
-1. [Technical information]()
+1. [Technical information](https://github.com/dinanjana/CO321-Project-IoT_Project/wiki/Technical-information)
 1. [Future]()
